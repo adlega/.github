@@ -17,19 +17,20 @@ Answer a few questions about your business and Adlega builds an operating model:
 
 ## What it does
 
-- **Cash and runway.** P&L, cash flow and a runway countdown that update with every edit.
-- **MRR waterfall.** New, expansion, contraction and churned MRR, month by month.
-- **Hiring plan.** Roles, salaries and start dates flow into burn, runway and the P&L,
-  so you see what each hire really costs.
-- **Scenarios and goal seek.** Compare hiring, pricing and churn scenarios side by side,
-  or set a target and let Adlega solve for the driver that gets you there.
+- **Cash and runway.** P&L, cash flow and runway in months.
+- **MRR waterfall.** One bridge from opening to closing MRR over the plan:
+  new, churn, and net expansion and other.
+- **Hiring plan.** Roles, salaries and start dates flow into costs, cash flow and runway.
+- **What-if and goal seek.** Change churn, price, marketing budgets, hosting and AI cost,
+  cash, tax or valuation inputs and see the result against your baseline.
+  Or set a target and let Adlega find the changes that get you there.
 - **AI CFO.** Describe your business in plain words and it turns that into assumptions
   and a full forecast. It answers finance questions from your own model.
 
 ## Who it is for
 
 SaaS founders who are not finance people. Pre-seed: your first real model.
-Seed: track burn multiple, NRR and CAC payback the way your next round will judge them.
+Seed: track CAC payback in the app, and check burn multiple and NRR with the free calculators.
 
 ## Free tools
 
@@ -53,8 +54,8 @@ Free SaaS calculators on adlega.com, no sign-up:
 
 [saas-metrics](https://github.com/adlega/saas-metrics): zero-dependency TypeScript functions
 for core SaaS metrics: churn, NRR and GRR, LTV, CAC payback, burn, runway, burn multiple,
-magic number, quick ratio and Rule of 40. Each function uses the same formula as the
-matching calculator. MIT licence.
+magic number, quick ratio and Rule of 40. Each of these metrics uses the same formula as
+the matching calculator. MIT licence.
 
 ```sh
 npm install @adlega/saas-metrics
